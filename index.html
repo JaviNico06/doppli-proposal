@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Propuesta estratégica y técnica para la aplicación de delivery local de Doppli en Salina Cruz, Oaxaca." />
+  <meta name="theme-color" content="#0e0e0e" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:title" content="Doppli — Propuesta de aplicación móvil" />
+  <meta property="og:description" content="Una plataforma local de delivery para clientes, repartidores y negocios." />
+  <meta property="og:type" content="website" />
+  <title>Propuesta App Doppli — Salina Cruz</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div id="prog" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+<!-- ══════ COVER ══════ -->
+<div class="cover">
+  <div class="cover-blob"></div>
+
+  <nav class="cover-nav" aria-label="Navegación principal">
+    <a class="doppli-wordmark" href="#inicio" aria-label="Doppli, volver al inicio">
+      <div class="wordmark-dot" aria-hidden="true"></div>
+      <span class="wordmark-text">doppli</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+    <div class="nav-links" id="primary-menu">
+      <a href="#features">Producto</a>
+      <a href="#screens">Experiencia</a>
+      <a href="#costos">Inversión</a>
+      <a class="nav-cta" href="#contacto">Siguiente paso</a>
+    </div>
+  </nav>
+
+  <div class="cover-body" id="inicio">
+    <div class="cover-left">
+      <p class="cover-eyebrow">App Móvil · Delivery Local</p>
+      <h1 class="cover-h1">La app que<br>Salina Cruz<br><span>necesita.</span></h1>
+      <p class="cover-desc">
+        Propuesta de desarrollo para la aplicación móvil oficial de Doppli —
+        el servicio de delivery que ya está operando en la ciudad, ahora con tecnología propia.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#features">Explorar propuesta <span aria-hidden="true">↘</span></a>
+        <a class="button button-ghost" href="#costos">Ver inversión</a>
+      </div>
+      <div class="cover-meta">
+        <div class="meta-row">
+          <span class="meta-label">Presentado a</span>
+          <span class="meta-value">Doppli · Salina Cruz, Oaxaca</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Desarrollador</span>
+          <span class="meta-value">Propuesta de desarrollo independiente</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Mano de obra</span>
+          <span class="meta-value red">$10,000 MXN</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Entrega</span>
+          <span class="meta-value">8 semanas desde aprobación</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cover-phone">
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="app-header">
+            <div class="app-header-top">
+              <span class="app-logo-sm">doppli</span>
+              <div class="app-dot-sm"></div>
+            </div>
+            <div class="app-search">🔍 &nbsp; Busca restaurantes...</div>
+          </div>
+          <div class="app-body">
+            <div class="app-cats">
+              <span class="cat-chip active">🍕 Todo</span>
+              <span class="cat-chip inactive">🍔 Burgers</span>
+              <span class="cat-chip inactive">🌮 Tacos</span>
+            </div>
+            <p class="app-section-title">ABIERTOS AHORA</p>
+            <div class="resto-cards">
+              <div class="resto-card-sm">
+                <div class="resto-img resto-img-red"></div>
+                <div class="resto-info">
+                  <p class="resto-name-sm">Pizzería Peligro</p>
+                  <p class="resto-meta-sm">20 min · $25 envío</p>
+                </div>
+                <span class="resto-badge-sm badge-open">Abierto</span>
+              </div>
+              <div class="resto-card-sm">
+                <div class="resto-img resto-img-orange"></div>
+                <div class="resto-info">
+                  <p class="resto-name-sm">Tacos Don Beto</p>
+                  <p class="resto-meta-sm">15 min · $20 envío</p>
+                </div>
+                <span class="resto-badge-sm badge-pop">Popular</span>
+              </div>
+              <div class="resto-card-sm">
+                <div class="resto-img resto-img-green"></div>
+                <div class="resto-info">
+                  <p class="resto-name-sm">Jugos La Marina</p>
+                  <p class="resto-meta-sm">10 min · $15 envío</p>
+                </div>
+                <span class="resto-badge-sm badge-open">Abierto</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-foot">
+    <div class="scroll-hint">
+      <span class="scroll-arrow">↓</span>
+      Desplazar para ver propuesta completa
+    </div>
+    <span class="cover-location">SALINA CRUZ · <span data-current-year>2026</span></span>
+  </div>
+</div>
+
+<main id="contenido">
+
+<!-- ══════ PROBLEMA / SOLUCIÓN ══════ -->
+<section class="s prob" id="problema">
+  <p class="s-tag reveal">01 / El Contexto</p>
+  <h2 class="s-title reveal">El problema<br>y la solución.</h2>
+  <div class="prob-grid">
+    <div class="prob-box problema reveal">
+      <p class="prob-box-label">Hoy sin app</p>
+      <h3>Doppli opera a ciegas</h3>
+      <ul class="prob-list">
+        <li>Los pedidos llegan por WhatsApp o teléfono — sin sistema</li>
+        <li>No hay historial de clientes ni datos de comportamiento</li>
+        <li>Los repartidores no tienen rastreo en tiempo real</li>
+        <li>Ningún negocio asociado puede ver sus pedidos</li>
+        <li>Depende de plataformas externas que cobran comisión</li>
+      </ul>
+      <div class="prob-box-bg">✗</div>
+    </div>
+    <div class="prob-box solucion reveal rd1">
+      <p class="prob-box-label">Con la app</p>
+      <h3>Doppli toma el control</h3>
+      <ul class="prob-list">
+        <li>App propia en iOS y Android — sin intermediarios</li>
+        <li>Panel de datos: pedidos, clientes, zonas más activas</li>
+        <li>Rastreo GPS de repartidores en tiempo real</li>
+        <li>Panel para que negocios gestionen su menú y pedidos</li>
+        <li>100% de las comisiones se quedan en Doppli</li>
+      </ul>
+      <div class="prob-box-bg">✓</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ FEATURES ══════ -->
+<section class="s features" id="features">
+  <p class="s-tag reveal">02 / Funcionalidades</p>
+  <h2 class="s-title reveal">Lo que tendrá<br>la app.</h2>
+  <p class="feat-intro reveal">
+    Tres aplicaciones en una: la app del cliente para pedir,
+    la app del repartidor para entregar, y el panel del negocio para administrar.
+  </p>
+
+  <div class="feat-grid">
+    <div class="feat-card reveal">
+      <span class="feat-num">01</span>
+      <div class="feat-emoji">📱</div>
+      <h3>App de Cliente</h3>
+      <p>Registro, explorar restaurantes, armar pedido, pago en app o contra entrega, seguimiento en vivo, historial y calificaciones.</p>
+      <span class="feat-tag">iOS + Android</span>
+    </div>
+
+    <div class="feat-card highlight reveal rd1">
+      <span class="feat-num">02</span>
+      <div class="feat-emoji">🛵</div>
+      <h3>App del Repartidor</h3>
+      <p>Recibe pedidos asignados, ruta óptima en mapa, confirmación de entrega con foto, historial de ganancias del día.</p>
+      <span class="feat-tag">GPS en tiempo real</span>
+    </div>
+
+    <div class="feat-card reveal rd2">
+      <span class="feat-num">03</span>
+      <div class="feat-emoji">🏪</div>
+      <h3>Panel del Negocio</h3>
+      <p>Los restaurantes asociados gestionan su menú, activan/desactivan platillos, ven pedidos entrantes y sus estadísticas.</p>
+      <span class="feat-tag">Web + móvil</span>
+    </div>
+
+    <div class="feat-card reveal rd1">
+      <span class="feat-num">04</span>
+      <div class="feat-emoji">🗺️</div>
+      <h3>Rastreo en Vivo</h3>
+      <p>El cliente ve en el mapa dónde va su pedido en tiempo real. El repartidor ve la ruta más rápida. Reduce cancelaciones.</p>
+      <span class="feat-tag">Google Maps API</span>
+    </div>
+
+    <div class="feat-card highlight2 reveal rd2">
+      <span class="feat-num">05</span>
+      <div class="feat-emoji">💳</div>
+      <h3>Pagos Integrados</h3>
+      <p>Efectivo contra entrega + pago en app con tarjeta. Con Stripe o MercadoPago — lo que el dueño prefiera.</p>
+      <span class="feat-tag">Stripe / MercadoPago</span>
+    </div>
+
+    <div class="feat-card reveal rd3">
+      <span class="feat-num">06</span>
+      <div class="feat-emoji">🔔</div>
+      <h3>Notificaciones Push</h3>
+      <p>"Tu pedido fue aceptado", "Tu repartidor en camino", "Entregado". Automatizadas. El cliente siempre sabe qué pasa.</p>
+      <span class="feat-tag">Firebase</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ SCREENS ══════ -->
+<section class="s screens-s" id="screens">
+  <p class="s-tag screens-tag reveal">03 / Pantallas principales</p>
+  <h2 class="s-title reveal">Así se va<br>a ver.</h2>
+
+  <div class="screens-row">
+    <!-- Inicio -->
+    <div class="screen-item">
+      <div class="screen-phone">
+        <div class="screen-notch-sm"></div>
+        <div class="screen-inner sc-home">
+          <div class="sc-home-header">
+            <div class="sc-h-top">
+              <span class="sc-h-greeting">Hola, Juan 👋</span>
+              <div class="sc-h-avatar"></div>
+            </div>
+            <div class="sc-h-search">🔍 &nbsp;¿Qué se te antoja?</div>
+          </div>
+          <div class="sc-body">
+            <div class="sc-cats-row">
+              <span class="sc-cat on">Todo</span>
+              <span class="sc-cat off">Pizza</span>
+              <span class="sc-cat off">Tacos</span>
+              <span class="sc-cat off">+</span>
+            </div>
+            <div class="sc-card">
+              <div class="sc-card-img sc-card-img-red"></div>
+              <div class="sc-card-txt">
+                <p class="sc-name">Pizzería Peligro</p>
+                <p class="sc-sub">⭐ 4.8 · 20 min · $25</p>
+              </div>
+            </div>
+            <div class="sc-card">
+              <div class="sc-card-img sc-card-img-orange"></div>
+              <div class="sc-card-txt">
+                <p class="sc-name">Tacos Don Beto</p>
+                <p class="sc-sub">⭐ 4.5 · 15 min · $20</p>
+              </div>
+            </div>
+            <div class="sc-card">
+              <div class="sc-card-img sc-card-img-blue"></div>
+              <div class="sc-card-txt">
+                <p class="sc-name">Mariscos El Puerto</p>
+                <p class="sc-sub">⭐ 4.9 · 25 min · $30</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="screen-caption">Inicio</span>
+    </div>
+
+    <!-- Rastreo -->
+    <div class="screen-item">
+      <div class="screen-phone">
+        <div class="screen-notch-sm"></div>
+        <div class="screen-inner sc-track">
+          <div class="sc-track-header">
+            <p class="sc-track-title">🛵 En camino...</p>
+            <p class="sc-track-id">#DPL-2847</p>
+          </div>
+          <div class="sc-map-placeholder">
+            <div class="sc-map-grid"></div>
+            <div class="sc-map-pin"></div>
+          </div>
+          <div class="sc-progress-bar">
+            <div class="sc-steps">
+              <div class="sc-step-dot done"></div>
+              <div class="sc-step-line done"></div>
+              <div class="sc-step-dot done"></div>
+              <div class="sc-step-line done"></div>
+              <div class="sc-step-dot current"></div>
+              <div class="sc-step-line"></div>
+              <div class="sc-step-dot pending"></div>
+            </div>
+            <div class="sc-step-label">
+              <span class="sc-step-txt">Pedido</span>
+              <span class="sc-step-txt">Prep</span>
+              <span class="sc-step-txt active">En ruta</span>
+              <span class="sc-step-txt">¡Llegó!</span>
+            </div>
+            <div class="sc-card driver-card">
+              <div class="sc-card-img sc-card-img-driver"></div>
+              <div class="sc-card-txt">
+                <p class="sc-name">Carlos · Repartidor</p>
+                <p class="sc-sub">⭐ 4.9 · ~8 min</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="screen-caption">Rastreo</span>
+    </div>
+
+    <!-- Perfil -->
+    <div class="screen-item">
+      <div class="screen-phone">
+        <div class="screen-notch-sm"></div>
+        <div class="screen-inner sc-profile">
+          <div class="sc-profile-header">
+            <div class="sc-avatar-big"></div>
+            <p class="sc-user-name">Juan García</p>
+            <p class="sc-user-sub">23 pedidos · Salina Cruz</p>
+          </div>
+          <div class="sc-menu-items">
+            <div class="sc-menu-row">
+              <span class="sc-menu-label">🛵 Mis pedidos</span>
+              <span class="sc-menu-arrow">›</span>
+            </div>
+            <div class="sc-menu-row">
+              <span class="sc-menu-label">📍 Mis direcciones</span>
+              <span class="sc-menu-arrow">›</span>
+            </div>
+            <div class="sc-menu-row">
+              <span class="sc-menu-label">💳 Métodos de pago</span>
+              <span class="sc-menu-arrow">›</span>
+            </div>
+            <div class="sc-menu-row">
+              <span class="sc-menu-label">⭐ Mis favoritos</span>
+              <span class="sc-menu-arrow">›</span>
+            </div>
+            <div class="sc-menu-row">
+              <span class="sc-menu-label">🔔 Notificaciones</span>
+              <span class="sc-menu-arrow">›</span>
+            </div>
+            <div class="sc-menu-row sc-menu-row-last">
+              <span class="sc-menu-label danger-text">🚪 Cerrar sesión</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="screen-caption">Perfil</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ STACK ══════ -->
+<section class="s stack-s" id="stack">
+  <p class="s-tag reveal">04 / Tecnología</p>
+  <h2 class="s-title reveal">El stack<br>técnico.</h2>
+  <div class="stack-grid">
+    <div class="stack-block dark reveal">
+      <p class="stack-block-label">App Móvil</p>
+      <h3>React Native</h3>
+      <p class="stack-copy stack-copy-dark">
+        Un solo código para iOS y Android. Más rápido de desarrollar, más fácil de mantener.
+        La app se ve nativa en ambos sistemas.
+      </p>
+      <div class="tech-chips">
+        <span class="tech-chip">React Native</span>
+        <span class="tech-chip">Expo</span>
+        <span class="tech-chip">TypeScript</span>
+        <span class="tech-chip">React Navigation</span>
+      </div>
+    </div>
+
+    <div class="stack-block reveal rd1">
+      <p class="stack-block-label">Backend / API</p>
+      <h3>Node.js + Firebase</h3>
+      <p class="stack-copy">
+        Firebase maneja autenticación, base de datos en tiempo real y notificaciones push.
+        Node.js para lógica de negocio y pagos.
+      </p>
+      <div class="tech-chips">
+        <span class="tech-chip">Node.js</span>
+        <span class="tech-chip">Firebase</span>
+        <span class="tech-chip">Firestore</span>
+        <span class="tech-chip">FCM Push</span>
+      </div>
+    </div>
+
+    <div class="stack-block accent reveal rd2">
+      <p class="stack-block-label">Mapas y GPS</p>
+      <h3>Google Maps API</h3>
+      <p class="stack-copy stack-copy-accent">
+        Rastreo en tiempo real, rutas óptimas para repartidores y cálculo de distancia
+        y tiempo estimado de entrega.
+      </p>
+      <div class="tech-chips">
+        <span class="tech-chip">Google Maps SDK</span>
+        <span class="tech-chip">Geolocation API</span>
+        <span class="tech-chip">Directions API</span>
+      </div>
+    </div>
+
+    <div class="stack-block reveal rd3">
+      <p class="stack-block-label">Pagos</p>
+      <h3>Stripe / MercadoPago</h3>
+      <p class="stack-copy">
+        Pagos con tarjeta desde la app, completamente seguros. MercadoPago si se prefiere
+        solución más local para México.
+      </p>
+      <div class="tech-chips">
+        <span class="tech-chip">Stripe</span>
+        <span class="tech-chip">MercadoPago</span>
+        <span class="tech-chip">Contra entrega</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ COSTOS ══════ -->
+<section class="s costos-s" id="costos">
+  <p class="s-tag reveal">05 / Inversión</p>
+  <h2 class="s-title reveal">Lo que esto<br>va a costar.</h2>
+  <div class="cost-layout">
+    <div class="reveal">
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th>Concepto</th>
+            <th>Tipo</th>
+            <th>Costo (MXN)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Desarrollo de la app</td>
+            <td class="cost-kind">Mano de obra · pago único</td>
+            <td class="price">$10,000</td>
+          </tr>
+          <tr>
+            <td>Google Maps API</td>
+            <td class="cost-kind">Mensual · uso bajo ≈ gratis al inicio</td>
+            <td class="gray-price">~$0 – $500/mes</td>
+          </tr>
+          <tr>
+            <td>Firebase (Hosting + DB)</td>
+            <td class="cost-kind">Mensual · gratis hasta cierto uso</td>
+            <td class="gray-price">~$0 – $300/mes</td>
+          </tr>
+          <tr>
+            <td>Apple Developer</td>
+            <td class="cost-kind">Anual · para publicar en App Store</td>
+            <td class="gray-price">~$1,700/año</td>
+          </tr>
+          <tr>
+            <td>Google Play</td>
+            <td class="cost-kind">Pago único · para publicar en Play Store</td>
+            <td class="gray-price">~$500 único</td>
+          </tr>
+          <tr>
+            <td>Stripe / MercadoPago</td>
+            <td class="cost-kind">Comisión por transacción · ~3.5%</td>
+            <td class="gray-price">% por venta</td>
+          </tr>
+          <tr class="cost-total-row">
+            <td>DESARROLLO TOTAL</td>
+            <td>Tu inversión como propietario</td>
+            <td class="price">$10,000</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="cost-note">
+        * Los servicios en gris son costos operativos del dueño de la app.
+        No son parte de la mano de obra del desarrollador.
+      </p>
+    </div>
+
+    <div class="cost-aside reveal rd1">
+      <div class="cost-aside-box">
+        <p class="box-label">Mano de obra</p>
+        <p class="box-value">$10,000</p>
+        <p class="box-desc">Pago único por desarrollo completo. App cliente + app repartidor + panel de negocios.</p>
+      </div>
+      <div class="cost-aside-box red">
+        <p class="box-label">Tiempo de entrega</p>
+        <p class="box-value">8 semanas</p>
+        <p class="box-desc">Desde la aprobación de esta propuesta hasta app funcional lista para publicar.</p>
+      </div>
+      <div class="cost-aside-box">
+        <p class="box-label">Incluye</p>
+        <div class="included-list">
+          <p>✓ &nbsp;Código fuente completo</p>
+          <p>✓ &nbsp;Publicación en App Store y Play Store</p>
+          <p>✓ &nbsp;1 mes de soporte post-lanzamiento</p>
+          <p>✓ &nbsp;Capacitación al equipo Doppli</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ TIMELINE ══════ -->
+<section class="s tl-s" id="timeline">
+  <p class="s-tag reveal">06 / Plan de trabajo</p>
+  <h2 class="s-title reveal">8 semanas.<br>App en mano.</h2>
+
+  <div class="tl-track">
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <p class="tl-week">Semana 1 – 2</p>
+      <h3 class="tl-title">Diseño y arquitectura</h3>
+      <p class="tl-desc">Diseño de todas las pantallas, flujos de usuario, definición de base de datos y estructura de la API. Se presenta para aprobación antes de escribir código.</p>
+    </div>
+
+    <div class="tl-item reveal rd1">
+      <div class="tl-dot"></div>
+      <p class="tl-week">Semana 3 – 4</p>
+      <h3 class="tl-title">Backend y autenticación</h3>
+      <p class="tl-desc">Configuración de Firebase, sistema de registro y login, base de datos de usuarios, restaurantes y pedidos. API lista para conectar la app.</p>
+    </div>
+
+    <div class="tl-item reveal rd2">
+      <div class="tl-dot"></div>
+      <p class="tl-week">Semana 5 – 6</p>
+      <h3 class="tl-title">App del cliente + repartidor</h3>
+      <p class="tl-desc">Desarrollo de las dos apps móviles. Explorar restaurantes, hacer pedidos, rastreo GPS, notificaciones push, historial y calificaciones.</p>
+    </div>
+
+    <div class="tl-item reveal rd3">
+      <div class="tl-dot"></div>
+      <p class="tl-week">Semana 7</p>
+      <h3 class="tl-title">Panel de negocios + pagos</h3>
+      <p class="tl-desc">Panel web para que los restaurantes gestionen su menú y pedidos. Integración de Stripe o MercadoPago para pagos en app.</p>
+    </div>
+
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <p class="tl-week">Semana 8 · Entrega</p>
+      <h3 class="tl-title">Pruebas, ajustes y publicación</h3>
+      <p class="tl-desc">Pruebas completas en dispositivos reales, corrección de bugs, publicación en App Store y Google Play, capacitación al equipo de Doppli.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ CTA ══════ -->
+<section class="cta-s" id="contacto">
+  <div class="cta-bg-text">DOPPLI</div>
+  <p class="cta-tag reveal">Siguiente paso</p>
+  <h2 class="cta-title reveal">Doppli se merece<br><em>su propia app.</em></h2>
+  <p class="cta-sub reveal">
+    Ya tienen el nombre, los clientes y la operación.
+    Solo falta la tecnología que lo soporte.
+  </p>
+  <div class="cta-actions reveal">
+    <a class="button button-light" href="#costos">Revisar inversión</a>
+    <a class="button button-outline" href="#timeline">Ver plan de trabajo</a>
+  </div>
+  <div class="cta-info reveal">
+    <span class="cta-info-label">Propuesta elaborada por</span>
+    <span class="cta-info-name">Desarrollador independiente</span>
+    <span class="cta-info-detail">Salina Cruz, Oaxaca · Ingeniería de software · <span data-current-year>2026</span></span>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <a class="doppli-wordmark" href="#inicio" aria-label="Volver al inicio">
+    <span class="wordmark-dot" aria-hidden="true"></span>
+    <span class="wordmark-text">doppli</span>
+  </a>
+  <p>Producto local. Tecnología propia. Crecimiento sostenible.</p>
+  <a href="#inicio">Volver arriba ↑</a>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
